@@ -1,0 +1,5 @@
+dataset,model,silhouette
+pump,FNL-CNN (FreqNorm),0.62
+pump,FNL-CNN (RA-FreqNorm),0.7032
+fan,FNL-CNN (FreqNorm),0.6803
+fan,FNL-CNN (RA-FreqNorm),0.6414

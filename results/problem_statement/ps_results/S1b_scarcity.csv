@@ -1,0 +1,5 @@
+,10 % faults,30 % faults,100 % faults
+C-ECAFormer (Wang 2023),0.0972,0.2054,0.3142
+Tiny-AST,0.1657,0.3467,0.4682
+FNL-CNN,0.6289,0.7906,0.8719
++ self-attention,0.412,0.7413,0.8521

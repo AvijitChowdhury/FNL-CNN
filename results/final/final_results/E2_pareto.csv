@@ -1,0 +1,3 @@
+,mean locked F1 (pump+fan),CPU 1-thread ms
+FNL-CNN (RA-FreqNorm),0.9152,8.6924
+FNL-CNN (FreqNorm),0.9034,8.01

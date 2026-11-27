@@ -1,0 +1,3 @@
+protocol,segment_acc
+random 1-s segment split (paper),0.9724 ± 0.0048
+recording-level locked split,0.9423 ± 0.0052

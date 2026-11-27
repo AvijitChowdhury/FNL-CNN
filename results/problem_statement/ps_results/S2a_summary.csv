@@ -1,0 +1,6 @@
+model,matched,mismatched,drop
+FNL-CNN,0.9625,0.7437,0.2188
+w/o per-band norm.,0.9563,0.7518,0.2045
+LADF (Lin 2026),0.4318,0.3167,0.1151
+C-ECAFormer (Wang 2023),0.5852,0.363,0.2222
+Tiny-AST,0.7965,0.6456,0.1509

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "FNL-CNN: A Lightweight Convolutional Network With Reference-Anchored Frequency Normalization for Noise-Robust Acoustic Fault Classification of Industrial Machines"
+authors:
+  - family-names: Chowdhury
+    given-names: Avijit
+    affiliation: "Chittagong University of Engineering & Technology (CUET)"
+  - family-names: Islam
+    given-names: "Md. Saiful"
+    affiliation: "Chittagong University of Engineering & Technology (CUET)"
+  - family-names: Zabin
+    given-names: Mahe
+    affiliation: "Woosong University"
+license: MIT
+repository-code: "https://github.com/<your-username>/FNL-CNN"

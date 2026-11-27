@@ -1,0 +1,5 @@
+config,params,cv_f1,noisy_cv_f1,bojnord_cv_f1
+FNL-CNN,416386,0.8719,0.3872,0.9481
+mean-squeeze gate (SE/ECA control),416422,0.8672,0.3463,0.96
+"PSE block, all stages",416452,0.8624,0.3502,0.9443
+"PSE block, stage 1",416408,0.8796,0.3623,0.92

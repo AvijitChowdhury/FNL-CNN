@@ -1,0 +1,10 @@
+,outcome,evidence
+FD-DW block (freq.-dependent depthwise): eligible (no clean cost on development data),MET,"CV +0.0071, Bojnord CV -0.0104"
+FD-DW block (freq.-dependent depthwise): noisy-CV gain,NOT MET,"-0.0304, p = 0.5712, wins 22/40"
+TC block (temporal contrast): eligible (no clean cost on development data),MET,"CV +0.0151, Bojnord CV -0.0174"
+TC block (temporal contrast): noisy-CV gain,NOT MET,"-0.0118, p = 0.8287, wins 17/40"
+FDTC block (both): eligible (no clean cost on development data),MET,"CV +0.0189, Bojnord CV -0.0075"
+FDTC block (both): noisy-CV gain,NOT MET,"-0.0349, p = 0.9885, wins 15/40"
+SubSpectralNorm (prior art): eligible (no clean cost on development data),MET,"CV +0.0141, Bojnord CV -0.0168"
+SubSpectralNorm (prior art): noisy-CV gain,NOT MET,"+0.0089, p = 0.2340, wins 23/40"
+stage1_winner,none,"largest noisy-CV gain among eligible blocks with >= +0.03, p < 0.05"

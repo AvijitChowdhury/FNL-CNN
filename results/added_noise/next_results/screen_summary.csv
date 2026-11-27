@@ -1,0 +1,6 @@
+config,params,cv_f1,noisy_cv_f1,bojnord_cv_f1
+FNL-CNN (RA-FreqNorm),416386,0.8818,0.5612,0.9543
+"SRA, level + tilt, all stages",416386,0.0215,0.0173,0.0951
+"SRA, tilt only, all stages",416386,0.8648,0.5263,0.9348
+"SRA, stage 1 only",416386,0.8613,0.5781,0.9499
+SRA with learned strength,416722,0.8744,0.5624,0.9336

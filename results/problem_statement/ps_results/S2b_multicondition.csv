@@ -1,0 +1,2 @@
+model,matched,mismatched,multi_condition,recovered
+FNL-CNN,0.9625,0.7437,0.9673,1.022

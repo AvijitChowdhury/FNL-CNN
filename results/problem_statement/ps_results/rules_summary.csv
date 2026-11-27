@@ -1,0 +1,13 @@
+,outcome,evidence
+D1,MET,smallest CV Δ = +0.0570 (TinyCNN-SE)
+N1,MET,"FNL-CNN 0.6095; Δ to edge-sized models {'ladf': np.float64(0.4177), 'mnv3': np.float64(0.1708), 'peng-cnnlstm': np.float64(0.3324), 'tinyast-paper': np.float64(0.3179), 'tinycnn-se': np.float64(0.0954)}"
+N2,REPORTED,"{'ResNet-18': {'Δ F1 (FNL-CNN − model)': 0.0275, 'params ×': 26.8, 'MACs ×': 15.3, 'comparable (Δ ≥ −0.02)': 'MET'}}"
+N3,NOT MET,gain at the two strongest added-noise levels -0.0826 vs original +0.0180
+A1,MET,Δ = {'+ self-attention': -0.0198}
+A2,NOT MET,"Δ (model − FNL-CNN) at 10 % vs 100 %: + self-attention -0.217/-0.020, C-ECAFormer (Wang 2023) -0.532/-0.558, Tiny-AST -0.463/-0.404"
+A3,MET,largest Δ at 10 % = -0.2169
+M1,MET,FNL-CNN 0.7437; best baseline 0.6456 (Tiny-AST)
+M2,NOT MET,"mean gain -0.0081, p = 0.5347, n = 18"
+M3,MET,recovered 1.02 of the gap
+E1,MET,"INT8 F1 drop +0.0000, INT8 file 0.58 MB, 1-thread CPU 9.6 ms"
+E2,MET,no model is faster and better

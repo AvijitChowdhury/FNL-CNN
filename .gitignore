@@ -1,0 +1,24 @@
+# Data and large artifacts
+data/*
+!data/README.md
+*.wav
+*.mp3
+*.npy
+*.npz
+*.pth
+*.pt
+*.onnx
+*.zip
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,6 @@
+config,params,cv_f1,noisy_cv_f1,bojnord_cv_f1
+FNL-CNN,416386,0.8719,0.3872,0.9481
+FD-DW block (freq.-dependent depthwise),461970,0.879,0.3568,0.9378
+TC block (temporal contrast),433186,0.887,0.3754,0.9307
+FDTC block (both),478770,0.8908,0.3523,0.9406
+SubSpectralNorm (prior art),426466,0.886,0.3962,0.9314

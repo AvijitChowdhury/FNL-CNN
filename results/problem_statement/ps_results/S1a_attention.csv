@@ -1,0 +1,2 @@
+model,CV Δ F1 (model − FNL-CNN),p (model > FNL-CNN),wins
++ self-attention,-0.0198,0.8838,4/10

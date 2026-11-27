@@ -1,0 +1,2 @@
+config,d_cv,d_locked,d_bojnord,d_bojnord_cv,d_noise,p_noise,p_noise_holm,wins_noise,d_xsnr,p_xsnr,p_xsnr_holm,wins_xsnr
+FNL-CNN (RA-FreqNorm),0.0099,0.0117,-0.0866,0.0062,0.1023,0.0,0.0,38/48,0.016,0.2062,0.2062,16/30

@@ -1,0 +1,2 @@
+model,Δ F1 (FNL-CNN − model),params ×,MACs ×,comparable (Δ ≥ −0.02)
+ResNet-18,0.0275,26.8,15.3,MET

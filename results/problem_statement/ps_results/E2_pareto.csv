@@ -1,0 +1,10 @@
+,mean locked F1 (pump+fan),CPU 1-thread ms
+ResNet-18,0.8685,53.0882
+C-ECAFormer (Wang 2023),0.2395,164.3533
+LADF (Lin 2026),0.2369,7.8196
+MobileNetV3-S,0.7994,10.5769
+CNN-LSTM (Peng),0.7058,3.138
+Tiny-AST,0.4805,28.8338
+TinyCNN-SE,0.7971,16.6227
+FNL-CNN,0.9034,9.604
+w/o per-band norm.,0.8854,9.1994

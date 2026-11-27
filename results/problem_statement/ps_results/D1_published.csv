@@ -1,0 +1,6 @@
+model,CV Δ F1 (FNL-CNN − model),p,FNL-CNN wins,locked Δ F1,locked wins
+LADF (Lin 2026),0.6435,0.001,10/10,0.6665,6/6
+C-ECAFormer (Wang 2023),0.5577,0.001,10/10,0.6639,6/6
+Tiny-AST,0.4037,0.001,10/10,0.4229,6/6
+TinyCNN-SE,0.057,0.0049,8/10,0.1063,6/6
+CNN-LSTM (Peng),0.2288,0.001,10/10,0.1976,6/6

@@ -1,0 +1,13 @@
+,outcome,evidence
+A(i) added-noise F1 gain,MET,"+0.1453, p = 0.0010, wins 10/10"
+A(ii) added-noise AUC gain,MET,"+0.0479, p = 0.0010, wins 10/10"
+A(iii) no clean cost,MET,"-0.0036, p = 0.6064, wins 4/10"
+"SRA, level + tilt, all stages: eligible (no clean cost on development data)",NOT MET,"CV -0.8603, Bojnord CV -0.8592"
+"SRA, level + tilt, all stages: noisy-CV gain",NOT MET,"-0.5439, p = 1.0000, wins 0/40"
+"SRA, tilt only, all stages: eligible (no clean cost on development data)",NOT MET,"CV -0.0170, Bojnord CV -0.0196"
+"SRA, tilt only, all stages: noisy-CV gain",NOT MET,"-0.0349, p = 0.7744, wins 17/40"
+"SRA, stage 1 only: eligible (no clean cost on development data)",NOT MET,"CV -0.0206, Bojnord CV -0.0044"
+"SRA, stage 1 only: noisy-CV gain",NOT MET,"+0.0169, p = 0.0733, wins 24/40"
+SRA with learned strength: eligible (no clean cost on development data),NOT MET,"CV -0.0074, Bojnord CV -0.0207"
+SRA with learned strength: noisy-CV gain,NOT MET,"+0.0013, p = 0.5344, wins 19/40"
+stage1_winner,none,"largest noisy-CV gain among eligible blocks with >= +0.03, p < 0.05"

@@ -1,0 +1,29 @@
+test,metric,scope,n,delta,wins,p
+"FNL-CNN > Freq-AFFNet, clean",acc,all datasets,9,0.0054,4/9,0.0781
+"FNL-CNN > Freq-AFFNet, clean",acc,MIMII IDs,9,0.0054,4/9,0.0781
+"FNL-CNN > Freq-AFFNet, clean",acc,M0,0,,-,
+"FNL-CNN > Freq-AFFNet, clean",acc,Bojnord,0,,-,
+"FNL-CNN > Freq-AFFNet, clean",macro_f1,all datasets,9,0.0164,6/9,0.0977
+"FNL-CNN > Freq-AFFNet, clean",macro_f1,MIMII IDs,9,0.0164,6/9,0.0977
+"FNL-CNN > Freq-AFFNet, clean",macro_f1,M0,0,,-,
+"FNL-CNN > Freq-AFFNet, clean",macro_f1,Bojnord,0,,-,
+"FNL-CNN > Freq-AFFNet, P4(a) added noise",syn_acc,M2-M6,9,0.088,7/9,0.0371
+"FNL-CNN > Freq-AFFNet, P4(a) added noise",syn_auc,M2-M6,9,0.2194,9/9,0.002
+"FNL-CNN > Freq-AFFNet, P4(a) machine interference",real_acc,M2-M6,9,-0.0167,3/9,0.8203
+"FNL-CNN > Freq-AFFNet, P4(a) machine interference",real_auc,M2-M6,9,0.0538,8/9,0.0039
+"FNL-CNN > Freq-AFFNet, P4(c) trained -6 dB, tested 0 dB",acc@x0,M2-M6,9,-0.0023,5/9,0.4531
+"FNL-CNN > Freq-AFFNet, P4(c) trained -6 dB, tested +6 dB",acc@x6,M2-M6,9,0.001,5/9,0.2344
+"FNL-CNN > Freq-AFFNet, P4(c) 0 dB",auc@x0,M2-M6,9,0.0038,3/9,0.2188
+"FNL-CNN > Freq-AFFNet, P4(c) +6 dB",auc@x6,M2-M6,9,0.0164,4/9,0.0625
+bridge: RA-FreqNorm helps the Freq-AFFNet backbone,acc,M0,0,,-,
+bridge: RA-FreqNorm helps the Freq-AFFNet backbone,syn_acc,M0,0,,-,
+bridge: RA-FreqNorm helps the Freq-AFFNet backbone,syn_auc,M0,0,,-,
+bridge: RA-FreqNorm helps the Freq-AFFNet backbone,real_acc,M0,0,,-,
+bridge: RA-FreqNorm helps the Freq-AFFNet backbone,acc@x0,M0,0,,-,
+bridge: RA-FreqNorm helps the Freq-AFFNet backbone,acc@x6,M0,0,,-,
+bridge: FNL-CNN loses robustness with min-max input,acc,M0,0,,-,
+bridge: FNL-CNN loses robustness with min-max input,syn_acc,M0,0,,-,
+bridge: FNL-CNN loses robustness with min-max input,syn_auc,M0,0,,-,
+bridge: FNL-CNN loses robustness with min-max input,real_acc,M0,0,,-,
+bridge: FNL-CNN loses robustness with min-max input,acc@x0,M0,0,,-,
+bridge: FNL-CNN loses robustness with min-max input,acc@x6,M0,0,,-,

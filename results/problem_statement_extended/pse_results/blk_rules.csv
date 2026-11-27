@@ -1,0 +1,8 @@
+,outcome,evidence
+mean-squeeze gate (SE/ECA control): eligible (no clean cost on development data),MET,"CV -0.0047, Bojnord CV +0.0119"
+mean-squeeze gate (SE/ECA control): noisy-CV gain,NOT MET,"-0.0409, p = 0.9799, wins 16/40"
+"PSE block, all stages: eligible (no clean cost on development data)",MET,"CV -0.0095, Bojnord CV -0.0038"
+"PSE block, all stages: noisy-CV gain",NOT MET,"-0.0370, p = 0.9325, wins 16/40"
+"PSE block, stage 1: eligible (no clean cost on development data)",NOT MET,"CV +0.0077, Bojnord CV -0.0281"
+"PSE block, stage 1: noisy-CV gain",NOT MET,"-0.0249, p = 0.9250, wins 19/40"
+stage1_winner,none,"largest noisy-CV gain among eligible blocks with >= +0.03, p < 0.05"
